@@ -1,5 +1,4 @@
-import 'package:flutter/material.dart';
-import 'package:intl/intl.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 import '../../../core/app_theme.dart';
 import '../../../providers/transaction_provider.dart';
@@ -19,7 +18,7 @@ class _AddTransactionScreenState extends State<AddTransactionScreen> {
   final _descCtrl = TextEditingController();
   late TxType _type;
   String _category = 'Food';
-  DateTime _date = DateTime.now();
+  final DateTime _date = DateTime.now();
 
   final incomeCats = ['Salary', 'Allowance', 'Freelance', 'Business', 'Gift', 'Other'];
   final expenseCats = ['Food', 'Transport', 'Education', 'Shopping', 'Bills', 'Health', 'Entertainment', 'Communication', 'Other'];
@@ -82,7 +81,7 @@ class _AddTransactionScreenState extends State<AddTransactionScreen> {
               ),
               const SizedBox(height: 16),
               DropdownButtonFormField<String>(
-                value: _category,
+                initialValue: _category,
                 items: _cats.map((c) => DropdownMenuItem(value: c, child: Text(c))).toList(),
                 onChanged: (v) => setState(() => _category = v!),
                 decoration: const InputDecoration(labelText: 'Category'),
