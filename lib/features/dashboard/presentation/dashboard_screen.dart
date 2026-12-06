@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:intl/intl.dart';
 import 'package:provider/provider.dart';
 import '../../../core/app_theme.dart';
@@ -27,7 +27,7 @@ class DashboardScreen extends StatelessWidget {
               const Text('Good morning', style: TextStyle(color: Colors.white70)),
               const Text('Mike Ander 👋', style: TextStyle(color: Colors.white, fontSize: 22, fontWeight: FontWeight.bold)),
               const SizedBox(height: 30),
-              Text('My Wallet', style: TextStyle(color: Colors.white.withOpacity(0.7))),
+              Text('My Wallet', style: TextStyle(color: Colors.white.withValues(alpha: 0.7))),
               Text(fmt.format(provider.balance), style: const TextStyle(color: Colors.white, fontSize: 38, fontWeight: FontWeight.bold)),
               const SizedBox(height: 30),
               Row(
@@ -76,7 +76,7 @@ class DashboardScreen extends StatelessWidget {
             Text(title, style: const TextStyle(color: AppColors.forest)),
             Text(fmt.format(amount), style: const TextStyle(color: AppColors.forest, fontSize: 16, fontWeight: FontWeight.bold)),
             const SizedBox(height: 10),
-            Container(height: 30, color: AppColors.forest.withOpacity(0.1)),
+            Container(height: 30, color: AppColors.forest.withValues(alpha: 0.1)),
           ],
         ),
       ),

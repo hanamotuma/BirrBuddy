@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../../../core/app_theme.dart';
 
 class BudgetScreen extends StatelessWidget {
@@ -73,7 +73,7 @@ class BudgetScreen extends StatelessWidget {
             ],
           ),
           const SizedBox(height: 4),
-          Text(subtitle, style: TextStyle(color: AppColors.forest.withOpacity(0.8), fontSize: 12)),
+          Text(subtitle, style: TextStyle(color: AppColors.forest.withValues(alpha: 0.8), fontSize: 12)),
         ],
       ),
     );
